@@ -1,5 +1,7 @@
 # Weather Data Scraper & Analyzer
 
+**Intern ID:** CITS7725
+
 This is a data science project that collects historical weather data for Noida, India, using the Open-Meteo API and performs exploratory data analysis (EDA) to visualize temperature trends and precipitation.
 
 ## Project Structure
